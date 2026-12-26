@@ -1,0 +1,68 @@
+{
+  "item": {
+    "id": "kebiao",
+    "restype": "canopus",
+    "name": "课程表",
+    "description": "课程表模块，可自主通知\n通知可能不稳定\n已适配\n小米手环10\n小米手环11",
+    "preview": [
+      "media/通知-测试.png",
+      "media/主界面.png"
+    ],
+    "icon": "media/kebiao-icon.png",
+    "cover": "media/M3头图1200x800.png",
+    "author": [
+      {
+        "name": "bandbbs_2876693",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10nfc": {
+      "version": "0.7.1",
+      "file_name": "downloads/kebiao-0.7.1.canopus",
+      "versionCode": 11,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.33"
+        ]
+      }
+    },
+    "xmb11": {
+      "version": "0.7.1",
+      "file_name": "downloads/kebiao-0.7.1.canopus",
+      "versionCode": 11,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.33"
+        ]
+      }
+    },
+    "xmb11nfc": {
+      "version": "0.7.1",
+      "file_name": "downloads/kebiao-0.7.1.canopus",
+      "versionCode": 11,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.33"
+        ]
+      }
+    },
+    "xmb10": {
+      "version": "0.7.1",
+      "file_name": "downloads/kebiao-0.7.1.canopus",
+      "versionCode": 11,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.33"
+        ]
+      }
+    }
+  },
+  "ext": {}
+}
