@@ -3,13 +3,13 @@
     "id": "kebiao",
     "restype": "canopus",
     "name": "课程表",
-    "description": "课程表模块，可自主通知\n通知可能不稳定\n已适配\n小米手环10\n小米手环11",
+    "description": "课程表模块，可自主通知\n免费，支持上课前提示和下课前提示，支持振动提示\n通知可能不稳定\n已验证：\n小米手环10 3.1.33\n小米手环11 4.100.211\n未真机测试：\n小米手环10pro 3.101.043\n小米手环9pro 3.1.190\n红米手表6 3.100.043",
     "preview": [
-      "media/通知-测试.png",
-      "media/主界面.png"
+      "media/横屏宣传图 (1).png",
+      "media/通知-测试.png"
     ],
     "icon": "media/kebiao-icon.png",
-    "cover": "media/M3头图1200x800.png",
+    "cover": "media/1798333136096_edit_95943008827547.jpg",
     "author": [
       {
         "name": "bandbbs_2876693",
@@ -60,6 +60,39 @@
         "abi": 2,
         "targets": [
           "xiaomi-band-10-3.1.33"
+        ]
+      }
+    },
+    "xmb10p": {
+      "version": "0.8.0",
+      "file_name": "downloads/kebiao-0.8.0-xiaomi-band-10-pro-3.101.043.canopus",
+      "versionCode": 12,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
+    },
+    "xmb9p": {
+      "version": "0.8.0",
+      "file_name": "downloads/kebiao-0.8.0-xiaomi-band-9-pro-3.1.190.canopus",
+      "versionCode": 12,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-9-pro-3.1.190"
+        ]
+      }
+    },
+    "xmrw6": {
+      "version": "0.8.1",
+      "file_name": "downloads/RW6.canopus",
+      "versionCode": 13,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "redmi-watch-6-3.100.043"
         ]
       }
     }
